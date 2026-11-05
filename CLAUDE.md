@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Website for the Bergfield Research Group (quantum transport theory, Department of Physics, Illinois State University). Hugo + [Hugo Blox](https://docs.hugoblox.com/) (academic-cv template, Tailwind v4), deployed to GitHub Pages from `justinb42/justinb42.github.io` at `https://justinb42.github.io/` (`bergfieldlab.org` is planned but not live). Content is almost entirely hand-written HTML inside Blox `markdown` blocks, styled by `assets/css/custom.css`.
+Website for the Bergfield Research Group (quantum transport theory, Department of Physics, Illinois State University). Hugo + [Hugo Blox](https://docs.hugoblox.com/) (academic-cv template, Tailwind v4), deployed to GitHub Pages from `bergfieldlab/bergfieldlab.github.io` at `https://bergfieldlab.github.io/` (`bergfieldlab.org` is planned but not live). Content is almost entirely hand-written HTML inside Blox `markdown` blocks, styled by `assets/css/custom.css`.
 
 ## Where things live
 

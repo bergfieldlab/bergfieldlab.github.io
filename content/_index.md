@@ -5,59 +5,34 @@ date: 2026-03-09
 type: landing
 
 sections:
-  # 1. Carousel + tagline (Hihath-style)
+  # 1. Name, one-paragraph introduction, two links, carousel
   - block: markdown
     design:
       spacing:
-        padding: ['2.5rem', '0', '2.5rem', '0']
+        padding: ['2.5rem', '0', '2rem', '0']
     content:
       title: ""
       text: |
         <div class="home-tagline-block">
           <h1>Bergfield Research Group</h1>
-          <p class="home-tagline">Reading the information hidden in quantum transport.</p>
+          <p class="home-intro">
+          We study how electrons carry charge, heat, spin, and information through molecules and
+          nanoscale devices. Our theoretical work asks how quantum interference shapes transport
+          and thermoelectric response.
+          </p>
           <p class="home-sub">Quantum transport theory · Department of Physics · Illinois State University</p>
+          <p class="home-actions">
+            <a class="home-action primary" href="/research/">Explore our research</a>
+            <a class="home-action" href="/members/">Meet the group</a>
+          </p>
         </div>
         {{< research-carousel >}}
 
-  # 2. Mission
+  # 2. Four research themes, one sentence each
   - block: markdown
     design:
       spacing:
-        padding: ['2.5rem', '0', '2.5rem', '0']
-    content:
-      title: ""
-      text: |
-        <div class="home-mission">
-          <p class="lead">
-          Quantum transport carries information not only in particle and energy currents, but also in
-          source memory, spectral correlations, coherent pathways, and spatial structure. We develop
-          thermoelectric probes to read that information, identify the conditions under which it becomes
-          inaccessible or irrelevant, and determine the thermodynamic resources required to erase or exploit it.
-          </p>
-          <p class="plain">
-          Put plainly: inside a molecule electrons behave like waves, and waves can cancel. Move the two contacts
-          by a single atom and the current can vanish, not because anything blocks it, but because it cancels
-          itself. Nature gives molecules their nearly perfect symmetry, and symmetry is what controls quantum
-          behavior, so these effects survive at room temperature, in real environments, and in devices large
-          enough to build. That is also what makes them useful: a fundamentally new way to switch current
-          without heating, materials that convert waste heat or light into electricity, and a working laboratory
-          for the physics of information itself.
-          </p>
-          <p>
-          We are a theory group working on molecular junctions and other open quantum conductors, where quantum
-          interference dominates the response even at room temperature. Our tools are nonequilibrium Green's
-          functions, many-body Dyson-equation methods, and quantum thermodynamics; our observables are the ones
-          experiments measure: conductance, thermopower, heat current, local temperature, and light.
-          <a href="/research/">Learn more about our research →</a>
-          </p>
-        </div>
-
-  # 3. Four research cards
-  - block: markdown
-    design:
-      spacing:
-        padding: ['2.5rem', '0', '2.5rem', '0']
+        padding: ['2rem', '0', '2.5rem', '0']
     content:
       title: ""
       text: |
@@ -67,7 +42,7 @@ sections:
             <div class="research-card-body">
               <div class="research-card-kicker">Theme 1</div>
               <h3>Many-body theory of quantum transport</h3>
-              <p>Exact few-body molecular Green's functions, electrode self-energies, and what a local temperature means far from equilibrium.</p>
+              <p>How interactions and coherence shape charge and heat flow through a single molecule.</p>
             </div>
           </a>
           <a class="research-card" href="/research/#thermoelectrics">
@@ -75,7 +50,7 @@ sections:
             <div class="research-card-body">
               <div class="research-card-kicker">Theme 2</div>
               <h3>Quantum-enhanced thermoelectrics</h3>
-              <p>Interference nodes and supernodes as a route to large thermopower, and thermopower as a probe and imaging tool.</p>
+              <p>Using quantum interference to enhance thermoelectric response, and thermopower to image it.</p>
             </div>
           </a>
           <a class="research-card" href="/research/#cavity">
@@ -83,7 +58,7 @@ sections:
             <div class="research-card-body">
               <div class="research-card-kicker">Theme 3</div>
               <h3>Cavity QED and transport</h3>
-              <p>Polaritons and plexcitons in molecular junctions; electroluminescence, photon statistics, and transport on one footing.</p>
+              <p>Molecular junctions inside optical cavities, where transport and light must be treated together.</p>
             </div>
           </a>
           <a class="research-card" href="/research/#information">
@@ -91,12 +66,12 @@ sections:
             <div class="research-card-body">
               <div class="research-card-kicker">Theme 4</div>
               <h3>Quantum transport and information</h3>
-              <p>Interference as which-way information, decoherence as Landauer erasure, and what complete accounting restores a thermodynamic bound.</p>
+              <p>What a measurement can learn from a quantum conductor, and what it costs to erase it.</p>
             </div>
           </a>
         </div>
 
-  # 4. Recent highlights
+  # 3. Recent highlights
   - block: markdown
     design:
       spacing:
@@ -104,9 +79,9 @@ sections:
     content:
       title: ""
       text: |
-        {{< newslist limit="5" >}}
+        {{< newslist limit="3" >}}
 
-  # 5. Featured publications
+  # 4. Featured publications
   - block: collection
     id: featured_publications
     content:
@@ -120,11 +95,11 @@ sections:
       view: article-grid
       columns: 2
 
-  # 6. PI
+  # 5. Contact strip
   - block: markdown
     design:
       spacing:
-        padding: ['2.5rem', '0', '2.5rem', '0']
+        padding: ['2rem', '0', '2.5rem', '0']
     content:
       title: ""
       text: |
@@ -132,11 +107,6 @@ sections:
           <div class="home-pi-text">
             <h2>Justin P. Bergfield</h2>
             <p class="home-pi-role">Professor of Physics, Illinois State University</p>
-            <p>
-            Justin investigates the quantum mechanical aspects of the flow of heat, charge, spin, and information
-            at the nanoscale, with an emphasis on molecule-based systems. His work bridges condensed matter physics,
-            chemistry, and electrical engineering.
-            </p>
             <p>
             <a href="/about/">About →</a> &nbsp;·&nbsp;
             <a href="/members/">Group members →</a> &nbsp;·&nbsp;
