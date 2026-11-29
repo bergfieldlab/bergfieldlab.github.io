@@ -24,7 +24,7 @@ sections:
         </div>
         </div>
 
-  # 2. Research areas, recent work, news, contact
+  # 2. Research areas (any number), recent work, news, contact
   - block: markdown
     design:
       spacing:
@@ -49,10 +49,16 @@ sections:
 
         <div class="home-row">
         <h2>Recent work</h2>
-        <p class="home-row-links">
-        <a href="https://doi.org/10.1021/acs.nanolett.4c04439">Conductance and thermopower&nbsp;→<small>Nano Letters (2024)</small></a>
-        <a href="https://doi.org/10.1021/acsnano.4c01297">Spin-dependent thermoelectric response&nbsp;→<small>ACS Nano (2024)</small></a>
-        </p>
+        <div class="home-papers">
+        <a class="home-paper" href="https://doi.org/10.1021/acs.nanolett.4c04439">
+        <img src="/featured_publications/nanolett-2024/featured.jpg" alt="Conductance and thermopower histograms and their joint distribution, used to identify quantum interference.">
+        <span><span class="home-paper-title">Conductance and thermopower&nbsp;→</span><small>Identifying quantum interference from joint conductance–thermopower statistics. Nano Letters (2024)</small></span>
+        </a>
+        <a class="home-paper" href="https://doi.org/10.1021/acsnano.4c01297">
+        <img src="/featured_publications/acsnano-2024/featured.jpg" alt="Spin-resolved transmission and thermopower, and the spin thermopower as a function of spin splitting.">
+        <span><span class="home-paper-title">Spin-dependent thermoelectric response&nbsp;→</span><small>Quantum interference enhancement of the spin thermopower. ACS Nano (2024)</small></span>
+        </a>
+        </div>
         </div>
 
         <div class="home-row">
