@@ -1,6 +1,6 @@
 ---
 date: 2026-04-02
-title: News Archive
+title: News
 type: landing
 
 sections:
@@ -8,5 +8,5 @@ sections:
     content:
       title: ""
       text: |
-        {{< newslist limit="100" >}}
+        {{< newslist limit="100" show_more="false" >}}
 ---

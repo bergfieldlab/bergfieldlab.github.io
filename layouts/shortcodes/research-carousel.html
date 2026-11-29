@@ -1,28 +1,25 @@
-{{/* Homepage image carousel. Edit slides here; timing is in assets/js/research-carousel.js */}}
-{{/* Band height is .jb-carousel-track in assets/css/custom.css. A group photo can
-     replace these slides: keep one slide and remove the extra dots below. */}}
-<div class="jb-carousel-wrap">
-  <div class="jb-carousel" id="research-carousel" aria-roledescription="carousel">
-    <div class="jb-carousel-track">
-      <div class="jb-slide active">
-        <img src="/media/research/scanning_thermopower_probe.jpg" alt="A scanning thermoelectric probe above a molecule on a metal surface.">
-        <div class="jb-caption"><strong>Scanning thermopower</strong><br>Imaging quantum interference with a thermoelectric probe</div>
-      </div>
-      <div class="jb-slide">
-        <img src="/media/research/spin_thermopower_bdt.jpg" alt="A benzenedithiol junction between magnetized electrodes, showing spin-split transport.">
-        <div class="jb-caption"><strong>Spin thermopower</strong><br>Turning waste heat into spin voltage</div>
-      </div>
-      <div class="jb-slide">
-        <img src="/media/research/multimode_benzene_pt.jpg" alt="A benzene molecule between two platinum electrodes.">
-        <div class="jb-caption"><strong>Many-body quantum transport</strong><br>Exact molecular theory wired to macroscopic electrodes</div>
-      </div>
-    </div>
-    <button class="jb-arrow jb-prev" aria-label="Previous slide">&#8249;</button>
-    <button class="jb-arrow jb-next" aria-label="Next slide">&#8250;</button>
-    <div class="jb-dots">
-      <button class="jb-dot active" aria-label="Go to slide 1"></button>
-      <button class="jb-dot" aria-label="Go to slide 2"></button>
-      <button class="jb-dot" aria-label="Go to slide 3"></button>
-    </div>
-  </div>
+{{- /* Homepage image carousel: image on top, one-line caption and dots underneath.
+       Edit slides and captions here (keep them in the same order, one dot per slide);
+       timing is in assets/js/research-carousel.js, sizes in assets/css/custom.css.
+       A group photo can replace these: keep one slide, one caption and one dot. */ -}}
+<div class="jb-carousel" id="research-carousel" aria-roledescription="carousel">
+<div class="jb-stage">
+<div class="jb-carousel-track">
+<div class="jb-slide active"><img src="/media/research/multimode_benzene_pt.jpg" alt="A benzene molecule between two platinum electrodes."></div>
+<div class="jb-slide"><img src="/media/research/scanning_thermopower_probe.jpg" alt="A scanning thermoelectric probe above a molecule on a metal surface."></div>
+<div class="jb-slide"><img src="/media/research/spin_thermopower_bdt.jpg" alt="A benzenedithiol junction between magnetized electrodes, showing spin-split transport."></div>
+</div>
+<button class="jb-arrow jb-prev" aria-label="Previous slide">&#8249;</button>
+<button class="jb-arrow jb-next" aria-label="Next slide">&#8250;</button>
+</div>
+<div class="jb-captions">
+<p class="jb-cap active">Single-molecule junction</p>
+<p class="jb-cap">Scanning thermopower probe</p>
+<p class="jb-cap">Spin-dependent thermopower</p>
+</div>
+<div class="jb-dots">
+<button class="jb-dot active" aria-label="Go to slide 1"></button>
+<button class="jb-dot" aria-label="Go to slide 2"></button>
+<button class="jb-dot" aria-label="Go to slide 3"></button>
+</div>
 </div>

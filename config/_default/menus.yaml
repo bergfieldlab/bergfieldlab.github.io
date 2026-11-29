@@ -1,12 +1,9 @@
-# Navigation links (weight sets order)
+# Navigation links (weight sets order). The site name in the navbar links home.
 main:
-  - name: Home
-    url: /
-    weight: 10
   - name: Research
     url: /research/
     weight: 20
-  - name: Members
+  - name: People
     url: /members/
     weight: 30
   - name: Publications

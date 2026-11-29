@@ -5,118 +5,65 @@ date: 2026-03-09
 type: landing
 
 sections:
-  # 1. Name, one-paragraph introduction, two links, carousel
+  # 1. Hero: image carousel on the left, headline and two links on the right
   - block: markdown
     design:
       spacing:
-        padding: ['2.5rem', '0', '2rem', '0']
+        padding: ['2.5rem', '0', '2.5rem', '0']
     content:
       title: ""
       text: |
-        <div class="home-tagline-block">
-          <h1>Bergfield Research Group</h1>
-          <p class="home-intro">
-          We study how electrons carry charge, heat, spin, and information through molecules and
-          nanoscale devices. Our theoretical work asks how quantum interference shapes transport
-          and thermoelectric response.
-          </p>
-          <p class="home-sub">Quantum transport theory · Department of Physics · Illinois State University</p>
-          <p class="home-actions">
-            <a class="home-action primary" href="/research/">Explore our research</a>
-            <a class="home-action" href="/members/">Meet the group</a>
-          </p>
-        </div>
+        <div class="home-hero">
+        <div class="home-hero-media">
         {{< research-carousel >}}
-
-  # 2. Four research themes, one sentence each
-  - block: markdown
-    design:
-      spacing:
-        padding: ['2rem', '0', '2.5rem', '0']
-    content:
-      title: ""
-      text: |
-        <div class="research-cards">
-          <a class="research-card" href="/research/#manybody">
-            <img src="/media/research/multimode_benzene_pt.jpg" alt="A benzene molecule between two platinum electrodes">
-            <div class="research-card-body">
-              <div class="research-card-kicker">Theme 1</div>
-              <h3>Many-body theory of quantum transport</h3>
-              <p>How interactions and coherence shape charge and heat flow through a single molecule.</p>
-            </div>
-          </a>
-          <a class="research-card" href="/research/#thermoelectrics">
-            <img src="/media/research/supernode_cross_conjugated.jpg" alt="A cross-conjugated molecule between gold electrodes">
-            <div class="research-card-body">
-              <div class="research-card-kicker">Theme 2</div>
-              <h3>Quantum-enhanced thermoelectrics</h3>
-              <p>Using quantum interference to enhance thermoelectric response, and thermopower to image it.</p>
-            </div>
-          </a>
-          <a class="research-card" href="/research/#cavity">
-            <img src="/media/research/ppe_wire.jpg" alt="A polyphenylene ether wire between gold electrodes">
-            <div class="research-card-body">
-              <div class="research-card-kicker">Theme 3</div>
-              <h3>Cavity QED and transport</h3>
-              <p>Molecular junctions inside optical cavities, where transport and light must be treated together.</p>
-            </div>
-          </a>
-          <a class="research-card" href="/research/#information">
-            <img src="/media/research/maxwell_demon.jpg" alt="Maxwell's demon">
-            <div class="research-card-body">
-              <div class="research-card-kicker">Theme 4</div>
-              <h3>Quantum transport and information</h3>
-              <p>What a measurement can learn from a quantum conductor, and what it costs to erase it.</p>
-            </div>
-          </a>
+        </div>
+        <div class="home-hero-text">
+        <h1>Quantum transport at the molecular scale</h1>
+        <p class="home-intro">We study how quantum interference shapes the flow of charge, heat, spin, and information through molecules and nanoscale devices.</p>
+        <p class="home-links"><a href="/research/">Research&nbsp;→</a> <a href="/members/">Meet the group&nbsp;→</a></p>
+        </div>
         </div>
 
-  # 3. Recent highlights
+  # 2. Research areas, recent work, news, contact
   - block: markdown
     design:
       spacing:
-        padding: ['2.5rem', '0', '2.5rem', '0']
+        padding: ['0', '0', '2rem', '0']
     content:
       title: ""
       text: |
-        {{< newslist limit="3" >}}
-
-  # 4. Featured publications
-  - block: collection
-    id: featured_publications
-    content:
-      title: Featured Publications
-      filters:
-        folders:
-          - featured_publications
-    design:
-      spacing:
-        padding: ['2.5rem', '0', '2.5rem', '0']
-      view: article-grid
-      columns: 2
-
-  # 5. Contact strip
-  - block: markdown
-    design:
-      spacing:
-        padding: ['2rem', '0', '2.5rem', '0']
-    content:
-      title: ""
-      text: |
-        <div class="home-pi">
-          <div class="home-pi-text">
-            <h2>Justin P. Bergfield</h2>
-            <p class="home-pi-role">Professor of Physics, Illinois State University</p>
-            <p>
-            <a href="/about/">About →</a> &nbsp;·&nbsp;
-            <a href="/members/">Group members →</a> &nbsp;·&nbsp;
-            <a href="mailto:jpbergf@ilstu.edu">jpbergf@ilstu.edu</a> &nbsp;·&nbsp;
-            <a href="https://scholar.google.com/citations?user=k2J0GZYAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
-            </p>
-            <p class="home-funding">
-            Supported by the National Science Foundation (PHY-2412920, DMR-1809024), the Air Force Research Laboratory, and Illinois State University.
-            <a href="/research/#funding">Funding →</a>
-            </p>
-          </div>
+        <div class="home-themes">
+        <a class="home-theme" href="/research/#manybody">
+        <h2>Quantum interference</h2>
+        <p>We uncover how quantum interference controls electron, heat, and spin transport through molecules.</p>
+        </a>
+        <a class="home-theme" href="/research/#thermoelectrics">
+        <h2>Thermoelectric transport</h2>
+        <p>We explore how molecular design and quantum effects enable efficient charge–heat conversion at the nanoscale.</p>
+        </a>
+        <a class="home-theme" href="/research/#cavity">
+        <h2>Light and matter</h2>
+        <p>We investigate light–matter interactions in molecules and nanoscale devices and their impact on transport.</p>
+        </a>
         </div>
+
+        <div class="home-row">
+        <h2>Recent work</h2>
+        <p class="home-row-links">
+        <a href="https://doi.org/10.1021/acs.nanolett.4c04439">Conductance and thermopower&nbsp;→<small>Nano Letters (2024)</small></a>
+        <a href="https://doi.org/10.1021/acsnano.4c01297">Spin-dependent thermoelectric response&nbsp;→<small>ACS Nano (2024)</small></a>
+        </p>
+        </div>
+
+        <div class="home-row">
+        {{< newslist limit="2" >}}
+        </div>
+
+        <p class="home-foot">
+        Justin P. Bergfield, Professor of Physics · Department of Physics, Illinois State University ·
+        <a href="mailto:jpbergf@ilstu.edu">jpbergf@ilstu.edu</a> ·
+        <a href="https://scholar.google.com/citations?user=k2J0GZYAAAAJ" target="_blank" rel="noopener">Google Scholar</a><br>
+        Supported by the National Science Foundation (PHY-2412920, DMR-1809024), the Air Force Research Laboratory, and Illinois State University.
+        <a href="/research/#funding">Funding&nbsp;→</a>
+        </p>
 ---

@@ -6,7 +6,7 @@ Website for the Bergfield Research Group (quantum transport theory, Department o
 
 | What | File |
 |---|---|
-| Homepage (carousel, mission, research cards, news, featured papers, PI) | `content/_index.md` |
+| Homepage (carousel + headline, three research areas, recent work, news, contact line) | `content/_index.md` |
 | Research program (anchors `#manybody`, `#thermoelectrics`, `#cavity`, `#information`, `#funding`) | `content/research/_index.md` |
 | Group members | `content/members/_index.md` |
 | About + bio block | `content/about/_index.md`, `data/authors/me.yaml` |

@@ -37,7 +37,7 @@ hugoblox:
     pack: "default"
     # Optional: Override theme pack colors
     colors:
-      primary: "#8b1e3f" # wine red; matches accents in assets/css/custom.css
+      primary: "#002147" # Oxford blue; matches accents in assets/css/custom.css
       secondary: ""
       neutral: "" # Affects gray utilities (text-gray-*, bg-gray-*)
     # Optional: Mode-specific color overrides
@@ -49,7 +49,7 @@ hugoblox:
       foreground: ""
       header:
         background: ""
-        foreground: "#8b1e3f"
+        foreground: "" # set per light/dark mode in assets/css/custom.css (--color-header-fg)
       footer:
         background: ""
         foreground: ""
@@ -87,7 +87,8 @@ hugoblox:
     # Stick to top on scroll
     sticky: true
     # Menu alignment
-    align: center # left | center | right
+    align: right # left | center | right
+    title: "Bergfield Lab" # short name shown in the navbar; the full site name is identity.name
     # Feature toggles
     search: true
     theme_toggle: true

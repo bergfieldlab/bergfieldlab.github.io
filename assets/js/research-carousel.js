@@ -6,6 +6,7 @@ document.addEventListener("DOMContentLoaded", function () {
   if (!carousel) return;
   const slides = carousel.querySelectorAll(".jb-slide");
   const dots = carousel.querySelectorAll(".jb-dot");
+  const caps = carousel.querySelectorAll(".jb-cap");
   if (!slides.length) return;
 
   let current = 0, timer = null;
@@ -14,6 +15,7 @@ document.addEventListener("DOMContentLoaded", function () {
     current = (i + slides.length) % slides.length;
     slides.forEach((s, k) => s.classList.toggle("active", k === current));
     dots.forEach((d, k) => d.classList.toggle("active", k === current));
+    caps.forEach((c, k) => c.classList.toggle("active", k === current));
   }
   function start() { stop(); timer = setInterval(() => show(current + 1), INTERVAL_MS); }
   function stop() { if (timer) { clearInterval(timer); timer = null; } }

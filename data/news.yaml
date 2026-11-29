@@ -1,11 +1,16 @@
 - date: "August 2026"
   sortdate: "2026-08-25"
-  text: "Helen Jilek received an Outstanding Student Poster Award for Exemplary Research at <a href=\"https://www.acs.org/events/all-events/acs-fall-2026.html\">ACS Fall 2026</a> in Chicago."
+  text: "Helen Jilek received an Outstanding Student Poster Award for Exemplary Research at <a href=\"https://www.acs.org/events/all-events/acs-fall-2026.html\">ACS Fall 2026</a> in Chicago, for her poster <em>Imaging quantum interference in molecular junctions with spatially resolved thermopower</em>."
   image: ""
 
 - date: "Summer 2026"
   sortdate: "2026-06-01"
   text: "Welcome to our summer researchers: Sadhvik Paladugu (George Mason), Sarayu Parsi (UIUC), Dhruv Marlapaty and Vivaan Menon (Normal Community High School), and Jacob Niles (ISU)."
+  image: ""
+
+- date: "April 2026"
+  sortdate: "2026-04-11"
+  text: "Four group members presented at the ISU University Research Symposium: Helen Jilek, <em>Imaging Quantum Interference with Spatially Resolved Thermopower</em> (poster and talk); Makayla Dudley, <em>Thermoelectric Signatures of DNA Nucleotides</em> (poster); Eren Erdoğan, <em>Quantum Interference and Dephasing in Molecular-Scale Electronic Transport</em> (talk); and Joshua Klein, <em>Quantum Transport Signatures of Polaritonic States in Molecular Cavity QED</em> (talk)."
   image: ""
 
 - date: "October 2025"
