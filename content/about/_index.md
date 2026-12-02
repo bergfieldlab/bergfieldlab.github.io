@@ -8,6 +8,20 @@ design:
   spacing: '6rem'
 
 sections:
+  - block: markdown
+    design:
+      spacing:
+        padding: ['1.5rem', '0', '0', '0']
+    content:
+      title: ""
+      text: |
+        <div class="page-hero" style="--hero:url('/media/hero/planetarium.jpg'); --hero-pos:center 60%; --hero-tint:rgba(0,33,71,0.30);">
+          <div class="page-hero-content">
+            <h1>About</h1>
+            <p>The group and its principal investigator</p>
+          </div>
+        </div>
+
   - block: resume-biography-3
     content:
       username: me

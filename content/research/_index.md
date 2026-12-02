@@ -7,7 +7,7 @@ sections:
     content:
       title: ""
       text: |
-        <div class="page-hero" style="--hero:url('/media/hero/isucampus.jpg'); --hero-pos:center 25%; --hero-tint:rgba(0,33,71,0.32);">
+        <div class="page-hero" style="--hero:url('/media/hero/hall-sunset.jpg'); --hero-pos:center 18%; --hero-tint:rgba(0,33,71,0.32);">
           <div class="page-hero-content">
             <h1>Research</h1>
             <p>Quantum transport, interference, and the thermodynamics of information</p>
