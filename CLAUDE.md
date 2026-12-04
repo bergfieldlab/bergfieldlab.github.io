@@ -8,6 +8,7 @@ Website for the Bergfield Research Group (quantum transport theory, Department o
 |---|---|
 | Homepage (carousel + headline, three research areas, recent work, news, contact line) | `content/_index.md` |
 | Research program (anchors `#manybody`, `#thermoelectrics`, `#cavity`, `#information`, `#funding`) | `content/research/_index.md` |
+| Outreach page and its browser activities | `content/outreach/_index.md`, `static/outreach/<name>/index.html` (standalone pages), previews in `static/media/outreach/` |
 | Group members | `content/members/_index.md` |
 | About + bio block | `content/about/_index.md`, `data/authors/me.yaml` |
 | Publications list | `content/publications/_index.md` (regenerate from `cite.bib` with `bib_to_publications_v2.py`) |

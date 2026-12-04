@@ -9,6 +9,9 @@ main:
   - name: Publications
     url: /publications/
     weight: 40
+  - name: Outreach
+    url: /outreach/
+    weight: 45
   - name: About
     url: /about/
     weight: 50
