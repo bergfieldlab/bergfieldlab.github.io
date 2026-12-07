@@ -1,7 +1,8 @@
 - date: "August 2026"
   sortdate: "2026-08-25"
   text: "Helen Jilek received an Outstanding Student Poster Award for Exemplary Research at <a href=\"https://www.acs.org/events/all-events/acs-fall-2026.html\">ACS Fall 2026</a> in Chicago, for her poster <em>Imaging quantum interference in molecular junctions with spatially resolved thermopower</em>."
-  image: ""
+  image: "/media/news/helen-acs-2026.jpg"
+  alt: "Helen Jilek holding her Outstanding Student Poster Award certificate from the ACS Division of Physical Chemistry."
 
 - date: "Summer 2026"
   sortdate: "2026-06-01"
@@ -9,8 +10,19 @@
   image: ""
 
 - date: "April 2026"
+  sortdate: "2026-04-13"
+  text: "Justin Bergfield received a 2026 <a href=\"https://universitycollege.illinoisstate.edu/about/impact-awards/\">Impact Award</a> from University College and the Office of the Provost, which recognizes impact on student retention and academic success at Illinois State."
+  image: "/media/news/impact-award-2026.jpg"
+  alt: "Justin Bergfield holding his 2026 Impact Award certificate."
+
+- date: "April 2026"
   sortdate: "2026-04-11"
   text: "Four group members presented at the ISU University Research Symposium: Helen Jilek, <em>Imaging Quantum Interference with Spatially Resolved Thermopower</em> (poster and talk); Makayla Dudley, <em>Thermoelectric Signatures of DNA Nucleotides</em> (poster); Eren Erdoğan, <em>Quantum Interference and Dephasing in Molecular-Scale Electronic Transport</em> (talk); and Joshua Klein, <em>Quantum Transport Signatures of Polaritonic States in Molecular Cavity QED</em> (talk)."
+  image: ""
+
+- date: "March 2026"
+  sortdate: "2026-03-24"
+  text: "Justin Bergfield joined the panel <em>Quantum Computing in Illinois: What is it and why should we be thinking about it?</em>, hosted by the ISU Office of Research, alongside Harley Johnson (Illinois Quantum &amp; Microelectronics Park), Wolfgang Pfaff (UIUC), and Hei-Chi Chan (UIS)."
   image: ""
 
 - date: "October 2025"

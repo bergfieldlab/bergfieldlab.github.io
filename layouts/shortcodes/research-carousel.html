@@ -1,25 +1,32 @@
 {{- /* Homepage image carousel: image on top, one-line caption and dots underneath.
-       Edit slides and captions here (keep them in the same order, one dot per slide);
-       timing is in assets/js/research-carousel.js, sizes in assets/css/custom.css.
-       A group photo can replace these: keep one slide, one caption and one dot. */ -}}
+       Each slide and its caption link to the paper or page the image belongs to.
+       Edit slides and captions here (same order, one dot per slide); timing is in
+       assets/js/research-carousel.js, sizes in assets/css/custom.css.
+       Slide classes: "fit" shows the whole image instead of cropping; "dark" gives it a black backdrop. */ -}}
 <div class="jb-carousel" id="research-carousel" aria-roledescription="carousel">
 <div class="jb-stage">
 <div class="jb-carousel-track">
-<div class="jb-slide active"><img src="/media/research/multimode_benzene_pt.jpg" alt="A benzene molecule between two platinum electrodes."></div>
-<div class="jb-slide"><img src="/media/research/scanning_thermopower_probe.jpg" alt="A scanning thermoelectric probe above a molecule on a metal surface."></div>
-<div class="jb-slide"><img src="/media/research/spin_thermopower_bdt.jpg" alt="A benzenedithiol junction between magnetized electrodes, showing spin-split transport."></div>
+<div class="jb-slide active"><a href="https://doi.org/10.1021/nn1030753" target="_blank" rel="noopener"><img src="/media/research/multimode_benzene_pt.jpg" alt="A benzene molecule between two platinum electrodes."></a></div>
+<div class="jb-slide"><a href="https://news.illinoisstate.edu/2024/12/from-waste-heat-to-quantum-innovation-advancing-spintronics/" target="_blank" rel="noopener"><img src="/media/research/spin_thermopower_bdt.jpg" alt="A benzenedithiol junction between magnetized electrodes, showing spin-split transport."></a></div>
+<div class="jb-slide"><a href="/research/#thermoelectrics"><img src="/media/research/scanning_thermopower_probe.jpg" alt="A scanning thermoelectric probe above a molecule on a metal surface."></a></div>
+<div class="jb-slide"><a href="https://doi.org/10.1021/nn100490g" target="_blank" rel="noopener"><img src="/media/research/supernode_cross_conjugated.jpg" alt="A molecule bridging two gold electrodes."></a></div>
+<div class="jb-slide fit dark"><a href="https://doi.org/10.1021/nn401027u" target="_blank" rel="noopener"><img src="/media/research/maxwell_demon.jpg" alt="A gargoyle standing in for Maxwell's demon."></a></div>
 </div>
 <button class="jb-arrow jb-prev" aria-label="Previous slide">&#8249;</button>
 <button class="jb-arrow jb-next" aria-label="Next slide">&#8250;</button>
 </div>
 <div class="jb-captions">
-<p class="jb-cap active">Single-molecule junction</p>
-<p class="jb-cap">Scanning thermopower probe</p>
-<p class="jb-cap">Spin-dependent thermopower</p>
+<p class="jb-cap active"><a href="https://doi.org/10.1021/nn1030753" target="_blank" rel="noopener">Counting the channels through one molecule · <em>ACS Nano</em> (2011)&nbsp;→</a></p>
+<p class="jb-cap"><a href="https://news.illinoisstate.edu/2024/12/from-waste-heat-to-quantum-innovation-advancing-spintronics/" target="_blank" rel="noopener">Turning waste heat into a spin voltage · ISU News&nbsp;→</a></p>
+<p class="jb-cap"><a href="/research/#thermoelectrics">Imaging interference with a thermoelectric probe · Research&nbsp;→</a></p>
+<p class="jb-cap"><a href="https://doi.org/10.1021/nn100490g" target="_blank" rel="noopener">Giant thermoelectric effect from supernodes · <em>ACS Nano</em> (2010)&nbsp;→</a></p>
+<p class="jb-cap"><a href="https://doi.org/10.1021/nn401027u" target="_blank" rel="noopener">Probing Maxwell's demon with a nanoscale thermometer · <em>ACS Nano</em> (2013)&nbsp;→</a></p>
 </div>
 <div class="jb-dots">
 <button class="jb-dot active" aria-label="Go to slide 1"></button>
 <button class="jb-dot" aria-label="Go to slide 2"></button>
 <button class="jb-dot" aria-label="Go to slide 3"></button>
+<button class="jb-dot" aria-label="Go to slide 4"></button>
+<button class="jb-dot" aria-label="Go to slide 5"></button>
 </div>
 </div>

@@ -1,12 +1,17 @@
 {{- /* News list from data/news.yaml (newest first).
-       limit="N" shows the first N items; show_more="false" hides the archive link. */ -}}
+       limit="N" shows the first N items; show_more="false" hides the archive link.
+       An item with image: "/media/news/x.jpg" (and optional alt: "...") gets a thumbnail that opens the full photo. */ -}}
 {{- $limit := int (.Get "limit") -}}
 {{- $showMore := .Get "show_more" | default "true" -}}
 <div class="news-block">
 <h2 class="news-title">News</h2>
 <div class="news-list">
 {{- range first $limit site.Data.news }}
+{{- if .image }}
+<p class="news-item has-image"><a class="news-thumb" href="{{ .image }}" target="_blank" rel="noopener"><img src="{{ .image }}" alt="{{ .alt | default "" }}" loading="lazy"></a><span class="news-body"><span class="news-date">{{ .date }}</span> <span class="news-text">{{ .text | safeHTML }}</span></span></p>
+{{- else }}
 <p class="news-item"><span class="news-date">{{ .date }}</span> <span class="news-text">{{ .text | safeHTML }}</span></p>
+{{- end }}
 {{- end }}
 </div>
 {{- if eq $showMore "true" }}

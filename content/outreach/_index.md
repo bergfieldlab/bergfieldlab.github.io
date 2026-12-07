@@ -30,12 +30,12 @@ sections:
         </p>
 
         <div class="outreach-apps">
-          <a class="outreach-app" href="/outreach/chsh/">
-            <img src="/media/outreach/chsh.jpg" alt="The color-matching game: four answers arranged in a square, with a table scoring each of the four rounds.">
+          <a class="outreach-app" href="/outreach/waves/">
+            <img src="/media/outreach/waves.jpg" alt="A string fixed at both ends vibrating in three loops, with buttons to choose the number of loops.">
             <div class="outreach-app-body">
-              <h3>Can you beat quantum physics?</h3>
-              <p>Two players, two secret numbers, and no talking. Pick your colors in advance and try to win every round. Then one rule changes, and the best any plan can do is 75%. Entangled particles manage 85%.</p>
-              <p class="outreach-meta">Entanglement · Bell's theorem · about 10 minutes</p>
+              <h3>What does nature allow?</h3>
+              <p>A guitar string is fixed at both ends. Find out which patterns fit and which one cannot, then send two pulses toward each other and watch them add up or cancel out.</p>
+              <p class="outreach-meta">Standing waves · superposition · about 5 minutes</p>
               <span class="outreach-go">Open the activity&nbsp;→</span>
             </div>
           </a>
@@ -48,14 +48,37 @@ sections:
               <span class="outreach-go">Open the activity&nbsp;→</span>
             </div>
           </a>
+          <a class="outreach-app" href="/outreach/chsh/">
+            <img src="/media/outreach/chsh.jpg" alt="The color-matching game: four answers arranged in a square, with a table scoring each of the four rounds.">
+            <div class="outreach-app-body">
+              <h3>Can you beat quantum physics?</h3>
+              <p>Two players, two secret numbers, and no talking. Pick your colors in advance and try to win every round. Then one rule changes, and the best any plan can do is 75%. Entangled particles manage 85%.</p>
+              <p class="outreach-meta">Entanglement · Bell's theorem · about 10 minutes</p>
+              <span class="outreach-go">Open the activity&nbsp;→</span>
+            </div>
+          </a>
+          <a class="outreach-app" href="/outreach/lock/">
+            <img src="/media/outreach/lock.jpg" alt="A combination lock beside a bar chart of four amplitudes, where the correct combination has grown to one and the others have cancelled.">
+            <div class="outreach-app-body">
+              <h3>Can a quantum computer unlock it?</h3>
+              <p>A lock has four possible combinations. Trying them one at a time can take three checks. Follow a quantum search step by step and see how interference picks out the right one after a single check.</p>
+              <p class="outreach-meta">Quantum search · interference · about 10 minutes</p>
+              <span class="outreach-go">Open the activity&nbsp;→</span>
+            </div>
+          </a>
         </div>
+
+        <p class="outreach-all">
+        Running a class? <a href="/outreach/playground/">Open all four on one screen&nbsp;→</a>
+        </p>
 
         <!-- Quantum Day photos go here: add a <h2>In the classroom</h2> section with
              a <div class="research-gallery"> of <figure><img><figcaption> blocks. -->
 
         <h2 id="visits">For teachers</h2>
         <p>
-        Both activities have a full-screen button for projecting, and both are built around making a guess
-        before seeing the answer. If you would like a classroom visit or a version adapted for your students, <a href="mailto:jpbergf@ilstu.edu">get in touch</a>.
+        Every activity has a full-screen button for projecting, and each one starts from a question to
+        discuss before the answer is revealed. The <a href="/outreach/playground/">all-in-one Playground</a> puts the four behind tabs, in the
+        order listed above, so a class can move from waves to a quantum algorithm without leaving the page. If you would like a classroom visit or a version adapted for your students, <a href="mailto:jpbergf@ilstu.edu">get in touch</a>.
         </p>
 ---

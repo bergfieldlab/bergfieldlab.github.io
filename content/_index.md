@@ -50,6 +50,22 @@ sections:
         <div class="home-row">
         <h2>Recent work</h2>
         <div class="home-papers">
+        <a class="home-paper" href="https://doi.org/10.1063/5.0295479">
+        <img src="/media/papers/jcp-dephasing-2025.jpg" alt="Journal of Chemical Physics, volume 163, 2025.">
+        <span><span class="home-paper-title">When dephasing fails&nbsp;→</span><small>Thermodynamic consequences of decoherence models in quantum transport. J. Chem. Phys. (2025)</small></span>
+        </a>
+        <a class="home-paper" href="https://doi.org/10.3390/e27101040">
+        <img src="/media/papers/entropy-series-2025.jpg" alt="Conductance and thermopower of junctions with one to four cross-conjugated units in series.">
+        <span><span class="home-paper-title">Cross-conjugated units in series&nbsp;→</span><small>Thermoelectric enhancement of series-connected cross-conjugated molecular junctions. Entropy (2025)</small></span>
+        </a>
+        <a class="home-paper" href="https://doi.org/10.3390/e27101000">
+        <img src="/media/papers/entropy-supernodes-2025.jpg" alt="Transmission through two molecular junctions with a dephasing probe attached, showing interference nodes.">
+        <span><span class="home-paper-title">Supernodes and dephasing&nbsp;→</span><small>Quantum interference supernodes, thermoelectric enhancement, and the role of dephasing. Entropy (2025)</small></span>
+        </a>
+        <a class="home-paper" href="https://doi.org/10.3390/quantum7040045">
+        <img src="/media/papers/qrep-nand-2025.jpg" alt="Conductance and thermopower of a molecular logic gate for each input state.">
+        <span><span class="home-paper-title">A molecular quantum NAND tree&nbsp;→</span><small>Many-body effects in a molecular quantum NAND tree. Quantum Reports (2025)</small></span>
+        </a>
         <a class="home-paper" href="https://doi.org/10.1021/acs.nanolett.4c04439">
         <img src="/featured_publications/nanolett-2024/featured.jpg" alt="Conductance and thermopower histograms and their joint distribution, used to identify quantum interference.">
         <span><span class="home-paper-title">Conductance and thermopower&nbsp;→</span><small>Identifying quantum interference from joint conductance–thermopower statistics. Nano Letters (2024)</small></span>
@@ -59,6 +75,7 @@ sections:
         <span><span class="home-paper-title">Spin-dependent thermoelectric response&nbsp;→</span><small>Quantum interference enhancement of the spin thermopower. ACS Nano (2024)</small></span>
         </a>
         </div>
+        <p class="home-row-more"><a href="/publications/">All publications&nbsp;→</a></p>
         </div>
 
         <div class="home-row">
