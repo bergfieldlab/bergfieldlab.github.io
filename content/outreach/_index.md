@@ -72,8 +72,21 @@ sections:
         Running a class? <a href="/outreach/playground/">Open all four on one screen&nbsp;→</a>
         </p>
 
-        <!-- Quantum Day photos go here: add a <h2>In the classroom</h2> section with
-             a <div class="research-gallery"> of <figure><img><figcaption> blocks. -->
+        <h2 id="classroom">In the classroom</h2>
+        <p>
+        During Midwest Quantum Week in December 2026, about 50 eighth graders from Thomas Metcalf School
+        visited the ISU physics department for a hands-on introduction to quantum science and computing.
+        With graduate student Joshua Klein, we explored superposition, interference, and Grover's algorithm
+        using Slinkies, strings, polarizers, and the simulations above. ISU senior Thomas Hrycenko then led
+        the students through a game of superposition tic-tac-toe. WGLT covered the visit:
+        <a href="https://www.wglt.org/local-news/2026-12-11/quantum-physics-presentation-sparks-curiosity-in-metcalf-students">Quantum physics presentation sparks curiosity in Metcalf students</a>.
+        </p>
+
+        <div class="outreach-photos">
+          <figure><img src="/media/outreach/metcalf-waves.jpg" alt="Two presenters crouch at either side of a classroom holding the ends of a long rope, sending a wave along the floor while students watch."><figcaption>What is a wave? Sending pulses down a rope.</figcaption></figure>
+          <figure><img src="/media/outreach/metcalf-slinky.jpg" alt="A stretched Slinky held across the front of the classroom, with a slide titled Slinky Wave-Cancel Challenge behind it."><figcaption>The Slinky challenge: can two waves cancel?</figcaption></figure>
+          <figure><img src="/media/outreach/metcalf-quantum-computer.jpg" alt="A student raises a hand during a slide asking what a quantum computer looks like."><figcaption>What does a quantum computer look like?</figcaption></figure>
+        </div>
 
         <h2 id="visits">For teachers</h2>
         <p>

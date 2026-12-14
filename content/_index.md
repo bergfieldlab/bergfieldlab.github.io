@@ -33,17 +33,17 @@ sections:
       title: ""
       text: |
         <div class="home-themes">
-        <a class="home-theme" href="/research/#manybody">
-        <h2>Quantum interference</h2>
-        <p>We uncover how quantum interference controls electron, heat, and spin transport through molecules.</p>
+        <a class="home-theme" href="/research/#energy">
+        <h2>Quantum-enhanced energy conversion</h2>
+        <p>We use quantum interference to control how molecules turn heat into electricity and spin currents, and electrical current into light.</p>
         </a>
-        <a class="home-theme" href="/research/#thermoelectrics">
-        <h2>Thermoelectric transport</h2>
-        <p>We explore how molecular design and quantum effects enable efficient charge–heat conversion at the nanoscale.</p>
+        <a class="home-theme" href="/research/#information">
+        <h2>Quantum information and thermodynamics</h2>
+        <p>We ask what transport measurements reveal about a quantum system, and what it costs to lose that information.</p>
         </a>
-        <a class="home-theme" href="/research/#cavity">
-        <h2>Light and matter</h2>
-        <p>We investigate light–matter interactions in molecules and nanoscale devices and their impact on transport.</p>
+        <a class="home-theme" href="/research/#theory">
+        <h2>Many-body quantum transport theory</h2>
+        <p>We develop theory and computational methods for interacting electrons in open, nonequilibrium quantum systems.</p>
         </a>
         </div>
 
