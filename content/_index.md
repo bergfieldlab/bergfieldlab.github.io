@@ -19,7 +19,7 @@ sections:
         </div>
         <div class="home-hero-text">
         <h1>Quantum transport at the molecular scale</h1>
-        <p class="home-intro">We study how quantum interference shapes the flow of charge, heat, spin, and information through molecules and nanoscale devices.</p>
+        <p class="home-intro">We investigate the interplay between quantum interference, information, and thermodynamics in molecular-scale systems.</p>
         <p class="home-links"><a href="/research/">Research&nbsp;→</a> <a href="/members/">Meet the group&nbsp;→</a></p>
         </div>
         </div>
@@ -79,14 +79,14 @@ sections:
         </div>
 
         <div class="home-row">
-        {{< newslist limit="2" >}}
+        {{< newslist limit="4" >}}
         </div>
 
         <p class="home-foot">
         Justin P. Bergfield, Professor of Physics · Department of Physics, Illinois State University ·
         <a href="mailto:jpbergf@ilstu.edu">jpbergf@ilstu.edu</a> ·
         <a href="https://scholar.google.com/citations?user=k2J0GZYAAAAJ" target="_blank" rel="noopener">Google Scholar</a><br>
-        Supported by the National Science Foundation (PHY-2412920, DMR-1809024), the Air Force Research Laboratory, and Illinois State University.
+        Supported by the National Science Foundation (PHY-2412920, DMR-1809024) and Illinois State University.
         <a href="/research/#funding">Funding&nbsp;→</a>
         </p>
 ---

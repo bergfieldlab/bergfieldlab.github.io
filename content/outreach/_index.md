@@ -92,6 +92,6 @@ sections:
         <p>
         Every activity has a full-screen button for projecting, and each one starts from a question to
         discuss before the answer is revealed. The <a href="/outreach/playground/">all-in-one Playground</a> puts the four behind tabs, in the
-        order listed above, so a class can move from waves to a quantum algorithm without leaving the page. If you would like a classroom visit or a version adapted for your students, <a href="mailto:jpbergf@ilstu.edu">get in touch</a>.
+        order listed above, so a class can move from waves to a quantum algorithm without leaving the page.
         </p>
 ---

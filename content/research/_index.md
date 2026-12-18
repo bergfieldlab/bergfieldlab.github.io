@@ -15,15 +15,11 @@ sections:
         </div>
 
         <p class="lead">
-        Our group develops theoretical and computational approaches to understanding quantum transport in
-        nanoscale systems. We are particularly interested in how quantum interference and electronic interactions
-        influence the flow of charge, energy, spin, and information through molecular-scale devices.
-        </p>
-
-        <p>
-        Much of our research focuses on single-molecule junctions, where molecular structure, symmetry, and
-        connectivity provide remarkable control over quantum mechanical properties. The work follows three
-        connected directions.
+        We investigate the nonequilibrium properties of interacting open quantum systems. We develop many-body
+        theories of quantum transport and optical response, with particular emphasis on the role of quantum
+        interference and electronic correlations in molecular-scale systems. Our research interests range from
+        fundamental questions in quantum information and thermodynamics to the development of materials and
+        devices for quantum-enhanced energy conversion.
         </p>
 
         <div class="research-dir" id="energy">
@@ -35,9 +31,9 @@ sections:
             </p>
             <p class="research-pubs-title">Selected publications</p>
             <ul class="research-pubs">
-              <li><a href="https://doi.org/10.1021/nn100490g" target="_blank" rel="noopener">Giant thermoelectric effect from transmission supernodes</a> <span class="research-pub-meta"><em>ACS Nano</em> (2010)</span></li>
-              <li><a href="https://doi.org/10.1021/acsnano.4c01297" target="_blank" rel="noopener">Quantum interference enhancement of the spin-dependent thermoelectric response</a> <span class="research-pub-meta"><em>ACS Nano</em> (2024)</span></li>
               <li><a href="https://doi.org/10.3390/e27101000" target="_blank" rel="noopener">Quantum interference supernodes, thermoelectric enhancement, and the role of dephasing</a> <span class="research-pub-meta"><em>Entropy</em> (2025)</span></li>
+              <li><a href="https://doi.org/10.1021/acsnano.4c01297" target="_blank" rel="noopener">Quantum interference enhancement of the spin-dependent thermoelectric response</a> <span class="research-pub-meta"><em>ACS Nano</em> (2024)</span></li>
+              <li><a href="https://doi.org/10.1021/nn100490g" target="_blank" rel="noopener">Giant thermoelectric effect from transmission supernodes</a> <span class="research-pub-meta"><em>ACS Nano</em> (2010)</span></li>
             </ul>
           </div>
         </div>
@@ -54,8 +50,8 @@ sections:
             </p>
             <p class="research-pubs-title">Selected publications</p>
             <ul class="research-pubs">
-              <li><a href="https://doi.org/10.1021/acs.nanolett.4c04439" target="_blank" rel="noopener">Identifying quantum interference effects from joint conductance–thermopower statistics</a> <span class="research-pub-meta"><em>Nano Lett.</em> (2024)</span></li>
               <li><a href="https://doi.org/10.1063/5.0295479" target="_blank" rel="noopener">When dephasing fails: Thermodynamic consequences of decoherence models in quantum transport</a> <span class="research-pub-meta"><em>J. Chem. Phys.</em> (2025)</span></li>
+              <li><a href="https://doi.org/10.1021/acs.nanolett.4c04439" target="_blank" rel="noopener">Identifying quantum interference effects from joint conductance–thermopower statistics</a> <span class="research-pub-meta"><em>Nano Lett.</em> (2024)</span></li>
               <li><a href="https://doi.org/10.1021/nn401027u" target="_blank" rel="noopener">Probing Maxwell's demon with a nanoscale thermometer</a> <span class="research-pub-meta"><em>ACS Nano</em> (2013)</span></li>
             </ul>
           </div>
@@ -70,9 +66,9 @@ sections:
             </p>
             <p class="research-pubs-title">Selected publications</p>
             <ul class="research-pubs">
-              <li><a href="https://doi.org/10.1103/PhysRevB.79.245125" target="_blank" rel="noopener">Many-body theory of electronic transport in single-molecule heterojunctions</a> <span class="research-pub-meta"><em>Phys. Rev. B</em> (2009)</span></li>
               <li><a href="https://doi.org/10.1021/acsnano.7b08816" target="_blank" rel="noopener">Emergence of Fourier's law of heat transport in quantum electron systems</a> <span class="research-pub-meta"><em>ACS Nano</em> (2018)</span></li>
               <li><a href="https://doi.org/10.1038/s41598-018-19382-2" target="_blank" rel="noopener">Signatures of plexcitonic states in molecular electroluminescence</a> <span class="research-pub-meta"><em>Sci. Rep.</em> (2018)</span></li>
+              <li><a href="https://doi.org/10.1103/PhysRevB.79.245125" target="_blank" rel="noopener">Many-body theory of electronic transport in single-molecule heterojunctions</a> <span class="research-pub-meta"><em>Phys. Rev. B</em> (2009)</span></li>
             </ul>
           </div>
         </div>

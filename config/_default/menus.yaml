@@ -12,6 +12,3 @@ main:
   - name: Outreach
     url: /outreach/
     weight: 45
-  - name: About
-    url: /about/
-    weight: 50
